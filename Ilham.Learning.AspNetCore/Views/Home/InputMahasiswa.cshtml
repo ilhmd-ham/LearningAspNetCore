@@ -1,0 +1,24 @@
+﻿@model Ilham.Learning.AspNetCore.Models.Mahasiswa
+
+<h2>Input Mahasiswa</h2>
+
+<form asp-action="InputMahasiswa", method="post">
+	<div>
+		<label>Nama</label>
+		<input asp-for="Nama" />
+		<span asp-validation-for="Nama"></span>
+	</div>
+	<div>
+		<label>Umur</label>
+		<input asp-for="Umur" />
+		<span asp-validation-for="Umur"></span>
+	</div>
+	<div>
+		<label>Jurusan</label>
+		<input asp-for="Jurusan" />
+		<span asp-validation-for="Jurusan"></span>
+	</div>
+	<button type="submit">Simpan</button>
+</form>
+
+<div asp-validation-summary="All"></div>
